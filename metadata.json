@@ -1,0 +1,6 @@
+{
+  "name": "Hometown Serenity — Client Portal Demo & Video Studio",
+  "description": "Interactive lead-generation demo of Hometown Serenity's private hypnotherapy client portal, 5-stage onboarding storyboard, and Gemini 4 Neon video marketing audit studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
